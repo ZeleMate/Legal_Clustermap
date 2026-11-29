@@ -9,12 +9,8 @@ setup(
         "pandas",
         "numpy",
         "scikit-learn",
-        "scipy",
-        "nltk",
         "sentence-transformers",
         "matplotlib",
-        "seaborn",
         "python-dotenv",
-        "pytest"
     ],
 )

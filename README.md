@@ -141,7 +141,6 @@ A program a következő főbb függőségeket használja:
 - pandas
 - scikit-learn
 - matplotlib
-- seaborn
 - sentence-transformers (a beágyazó modellhez)
 - Docker (opcionális, ha Docker-t használsz)
 

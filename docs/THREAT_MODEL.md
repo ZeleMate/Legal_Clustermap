@@ -1,4 +1,4 @@
-# Threat model — Legal_Clustermap
+# Threat model for Legal_Clustermap
 
 Living document. Update it when a new entry point, data store, external service is added. Last reviewed: _YYYY-MM-DD_.
 
